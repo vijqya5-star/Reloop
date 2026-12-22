@@ -1,0 +1,6 @@
+{
+  "name": "ReLoop",
+  "description": "Sort it. Reuse it. Share it. Reloop it. Know exactly where your waste goes, schedule pickups, donate locally, and give materials a second life.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

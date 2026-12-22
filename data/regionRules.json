@@ -1,0 +1,250 @@
+{
+  "disclaimer": "General guidance only. Sorting rules and bin colors vary by municipality. Check your local rules.",
+  "regions": [
+    {
+      "id": "general",
+      "name": "General / International",
+      "country": "Any",
+      "municipalityUrl": "",
+      "municipalityLabel": "Add your local council recycling page in Settings",
+      "notes": "Uses common international best-practice guidance. Confirm specific plastic resin codes and bin colors with your local collector.",
+      "streams": {
+        "Recyclable": {
+          "binColorName": "Blue bin (varies locally)",
+          "accepted": "Clean paper, flattened cardboard, rinsed glass jars/bottles, metal cans, rigid plastic bottles (#1 PET, #2 HDPE).",
+          "pizzaBoxRule": "Clean lid goes in recycling; greasy, cheese-stained bottom goes in organic or general waste."
+        },
+        "Organic": {
+          "binColorName": "Green or brown bin (varies locally)",
+          "accepted": "Fruit and vegetable scraps, coffee grounds, tea leaves, eggshells, yard trimmings, soiled plain paper.",
+          "pizzaBoxRule": "Plain greasy cardboard without plastic liner can be composted or placed in organic waste if accepted."
+        },
+        "Electronic": {
+          "binColorName": "E-waste drop-off (never household bin)",
+          "accepted": "Phones, laptops, chargers, cables, small appliances, LED bulbs, circuit boards.",
+          "pizzaBoxRule": "Not applicable."
+        },
+        "General": {
+          "binColorName": "Gray or black bin (varies locally)",
+          "accepted": "Mixed foil-lined snack wrappers, broken ceramics, dirty waxed cartons, non-recyclable composites.",
+          "pizzaBoxRule": "Place greasy pizza box bottoms in general waste if your area lacks food/compost collection."
+        },
+        "Hazardous": {
+          "binColorName": "Hazardous waste drop-off (safety stream)",
+          "accepted": "Batteries (AA, AAA, lithium), liquid paint, household chemicals, pressurized aerosols, sharps, expired medicines.",
+          "pizzaBoxRule": "Not applicable."
+        }
+      }
+    },
+    {
+      "id": "us",
+      "name": "United States (General)",
+      "country": "United States",
+      "municipalityUrl": "",
+      "municipalityLabel": "Enter your city sanitation URL",
+      "notes": "Many US cities use single-stream blue bins; plastic film goes to grocery store drop-offs rather than curbside.",
+      "streams": {
+        "Recyclable": {
+          "binColorName": "Blue curbside cart (typical)",
+          "accepted": "Paper, cardboard, metal cans, glass bottles, plastic bottles and jugs (caps on per local MRF).",
+          "pizzaBoxRule": "Most US programs now accept empty pizza boxes with light oil; heavily soaked or cheesy boxes should be torn apart."
+        },
+        "Organic": {
+          "binColorName": "Green organics cart (where available)",
+          "accepted": "Food scraps, food-soiled paper, yard trimmings.",
+          "pizzaBoxRule": "Greasy, unlined cardboard goes in green organics where curbside composting exists."
+        },
+        "Electronic": {
+          "binColorName": "Retail or county e-waste drop-off",
+          "accepted": "Phones, cords, chargers, TVs, computers, small electronics.",
+          "pizzaBoxRule": "Not applicable."
+        },
+        "General": {
+          "binColorName": "Black or gray trash cart",
+          "accepted": "Chip bags, styrofoam, broken dishware, waxed cups.",
+          "pizzaBoxRule": "Cheesy or soaked sections go in trash if no organics bin is provided."
+        },
+        "Hazardous": {
+          "binColorName": "HHW facility or retail battery drop-off",
+          "accepted": "Batteries, latex/oil paint, pesticides, fluorescent bulbs, medications.",
+          "pizzaBoxRule": "Not applicable."
+        }
+      }
+    },
+    {
+      "id": "uk",
+      "name": "United Kingdom (General)",
+      "country": "United Kingdom",
+      "municipalityUrl": "",
+      "municipalityLabel": "Enter your local council waste URL",
+      "notes": "Bin colors vary significantly by council. Always verify kerbside collections for glass, food caddies, and soft plastics.",
+      "streams": {
+        "Recyclable": {
+          "binColorName": "Council recycling bin / dry mixed",
+          "accepted": "Paper, cardboard, tins, cans, glass bottles, plastic bottles/tubs/trays.",
+          "pizzaBoxRule": "Tear off clean lid for recycling; heavily greased base goes in general waste unless council food waste accepts cardboard."
+        },
+        "Organic": {
+          "binColorName": "Food caddy / garden bin",
+          "accepted": "Food scraps, coffee grounds, peelings, garden waste.",
+          "pizzaBoxRule": "Usually food waste caddies do not take bulky cardboard; check your council guidance."
+        },
+        "Electronic": {
+          "binColorName": "Household Waste Recycling Centre (WEEE)",
+          "accepted": "Small electricals, cables, chargers, phones, bulbs.",
+          "pizzaBoxRule": "Not applicable."
+        },
+        "General": {
+          "binColorName": "Residual waste bin",
+          "accepted": "Non-recyclable film, crisps packets (unless supermarket drop-off), broken ceramics.",
+          "pizzaBoxRule": "Greasy pizza box base typically belongs in residual waste."
+        },
+        "Hazardous": {
+          "binColorName": "Supermarket battery bin / HWRC / pharmacy",
+          "accepted": "Household batteries, leftover paint, chemicals, medicines (return to pharmacy).",
+          "pizzaBoxRule": "Not applicable."
+        }
+      }
+    },
+    {
+      "id": "eu",
+      "name": "European Union (General)",
+      "country": "European Union",
+      "municipalityUrl": "",
+      "municipalityLabel": "Enter your municipal waste authority URL",
+      "notes": "Many EU countries separate paper, glass (often by color), lightweight packaging (yellow bin/bag), and bio-waste.",
+      "streams": {
+        "Recyclable": {
+          "binColorName": "Paper (blue), Glass (bank), Packaging (yellow)",
+          "accepted": "Separated by material stream where required.",
+          "pizzaBoxRule": "Clean cardboard in paper; greasy cardboard in residual waste or bio-waste per local rule."
+        },
+        "Organic": {
+          "binColorName": "Brown bio-waste bin",
+          "accepted": "Kitchen scraps, peelings, coffee grounds, plant cuttings.",
+          "pizzaBoxRule": "Check if greasy unbleached cardboard is accepted in bio-waste."
+        },
+        "Electronic": {
+          "binColorName": "WEEE retail take-back or civic depot",
+          "accepted": "Electronics, chargers, cables, lamps.",
+          "pizzaBoxRule": "Not applicable."
+        },
+        "General": {
+          "binColorName": "Residual waste bin",
+          "accepted": "Dirty packaging, ceramics, composites not covered by deposit/packaging stream.",
+          "pizzaBoxRule": "Heavily soiled box goes in residual waste."
+        },
+        "Hazardous": {
+          "binColorName": "Collection point / retail battery box",
+          "accepted": "Batteries, liquid paint, solvents, medicines (pharmacy).",
+          "pizzaBoxRule": "Not applicable."
+        }
+      }
+    },
+    {
+      "id": "in",
+      "name": "India (General)",
+      "country": "India",
+      "municipalityUrl": "",
+      "municipalityLabel": "Enter your city municipal corporation URL",
+      "notes": "Follows common dry/wet/domestic hazardous source segregation guidelines; verify ward-level collection schedules.",
+      "streams": {
+        "Recyclable": {
+          "binColorName": "Dry waste bin (typically blue)",
+          "accepted": "Clean dry paper, cardboard, metal cans, glass bottles, clean rinsed plastics.",
+          "pizzaBoxRule": "Clean lid goes in dry waste; heavily oiled portion goes in wet/compost or rejects per local rules."
+        },
+        "Organic": {
+          "binColorName": "Wet waste bin (typically green)",
+          "accepted": "Vegetable peels, food leftovers, flowers, coffee grounds, tea leaves.",
+          "pizzaBoxRule": "Small torn oily plain cardboard pieces can be mixed with dry leaves in home composting."
+        },
+        "Electronic": {
+          "binColorName": "Authorized e-waste drop-off / recycler",
+          "accepted": "Phones, chargers, cables, batteries, CFLs, appliances.",
+          "pizzaBoxRule": "Not applicable."
+        },
+        "General": {
+          "binColorName": "Reject / sanitary waste (check city rule)",
+          "accepted": "Multi-layer chip packets, broken ceramics, contaminated tissues.",
+          "pizzaBoxRule": "If not compostable locally, place greasy sections in dry rejects."
+        },
+        "Hazardous": {
+          "binColorName": "Domestic hazardous bin (typically red/black) or drop-off",
+          "accepted": "Batteries, paint tins, expired medicines, chemicals, aerosols.",
+          "pizzaBoxRule": "Not applicable."
+        }
+      }
+    },
+    {
+      "id": "au",
+      "name": "Australia (General)",
+      "country": "Australia",
+      "municipalityUrl": "",
+      "municipalityLabel": "Enter your council waste URL",
+      "notes": "Many Australian councils use yellow recycling, green FOGO (food organics & garden organics), and red landfill bins.",
+      "streams": {
+        "Recyclable": {
+          "binColorName": "Yellow-lid recycling bin (typical)",
+          "accepted": "Clean cardboard, paper, aluminum/steel cans, glass bottles, rigid plastics.",
+          "pizzaBoxRule": "Clean lid in yellow bin; greasy base in FOGO (if offered) or red bin."
+        },
+        "Organic": {
+          "binColorName": "Green-lid FOGO / garden bin",
+          "accepted": "Food scraps, coffee grounds, garden prunings (FOGO areas).",
+          "pizzaBoxRule": "Greasy plain pizza boxes are widely accepted in FOGO bins."
+        },
+        "Electronic": {
+          "binColorName": "Council e-waste / retail drop-off",
+          "accepted": "Phones, cables, chargers, computers, TVs.",
+          "pizzaBoxRule": "Not applicable."
+        },
+        "General": {
+          "binColorName": "Red-lid general waste bin",
+          "accepted": "Soft plastics (unless council scheme), chip bags, broken ceramics.",
+          "pizzaBoxRule": "Greasy pizza box base goes in red bin if you only have garden waste (no FOGO)."
+        },
+        "Hazardous": {
+          "binColorName": "Community recycling centre / battery drop-off",
+          "accepted": "Batteries, paints, chemicals, gas bottles, aerosols.",
+          "pizzaBoxRule": "Not applicable."
+        }
+      }
+    },
+    {
+      "id": "ca",
+      "name": "Canada (General)",
+      "country": "Canada",
+      "municipalityUrl": "",
+      "municipalityLabel": "Enter your municipality waste URL",
+      "notes": "Blue box, green bin organics, and household hazardous depots vary by province and city.",
+      "streams": {
+        "Recyclable": {
+          "binColorName": "Blue bin / box (typical)",
+          "accepted": "Clean paper, cardboard, cans, glass jars, rigid plastic containers.",
+          "pizzaBoxRule": "Clean lid in blue box; greasy bottom goes in green bin organics."
+        },
+        "Organic": {
+          "binColorName": "Green bin organics",
+          "accepted": "Food scraps, soiled paper, coffee grounds, yard waste.",
+          "pizzaBoxRule": "Unlined greasy pizza boxes go in the green bin where accepted."
+        },
+        "Electronic": {
+          "binColorName": "Provincial e-waste depot",
+          "accepted": "Phones, laptops, cables, chargers, small appliances.",
+          "pizzaBoxRule": "Not applicable."
+        },
+        "General": {
+          "binColorName": "Garbage bin",
+          "accepted": "Foil chip bags, broken ceramics, waxed paper.",
+          "pizzaBoxRule": "Greasy boxes go in garbage only if green bin organics is unavailable."
+        },
+        "Hazardous": {
+          "binColorName": "HHW depot / pharmacy / battery drop-off",
+          "accepted": "Batteries, liquid paint, chemicals, fluorescent lights, sharps, medicine.",
+          "pizzaBoxRule": "Not applicable."
+        }
+      }
+    }
+  ]
+}

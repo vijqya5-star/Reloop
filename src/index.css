@@ -1,0 +1,309 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-brand-dark: #0F2E22;
+  --color-primary: var(--theme-primary);
+  --color-accent: #C5F277;
+  --color-tint: var(--theme-tint);
+  --color-background: var(--theme-bg);
+  --color-surface: var(--theme-surface);
+  --color-text: var(--theme-text);
+  --color-text-muted: var(--theme-text-muted);
+  --color-border: var(--theme-border);
+
+  --color-cat-recycle: #2E7DD7;
+  --color-cat-organic: #3F9B3F;
+  --color-cat-electronic: #7A4FD6;
+  --color-cat-general: #6B7280;
+  --color-cat-hazard: #D9480F;
+}
+
+:root {
+  --theme-bg: #EDF2EA;
+  --theme-bg-canvas:
+    radial-gradient(62% 48% at 8% 12%, rgba(197, 242, 119, 0.24) 0%, transparent 72%),
+    radial-gradient(54% 52% at 92% 18%, rgba(46, 125, 215, 0.12) 0%, transparent 70%),
+    radial-gradient(58% 46% at 78% 88%, rgba(31, 138, 91, 0.15) 0%, transparent 72%),
+    radial-gradient(48% 42% at 18% 82%, rgba(217, 198, 152, 0.22) 0%, transparent 70%),
+    linear-gradient(155deg, #F3F6EF 0%, #E7EFE5 48%, #ECEFE6 100%);
+  --theme-surface: #FAFBF7;
+  --theme-surface-glass: rgba(250, 251, 247, 0.78);
+  --theme-primary: #1F8A5B;
+  --theme-primary-hover: #187049;
+  --theme-tint: #D5ECDC;
+  --theme-text: #13221B;
+  --theme-text-muted: #4C5B52;
+  --theme-border: rgba(15, 46, 34, 0.10);
+
+  --color-brand-dark: #0F2E22;
+  --color-accent: #C5F277;
+  --color-cat-recycle: #2E7DD7;
+  --color-cat-organic: #3F9B3F;
+  --color-cat-electronic: #7A4FD6;
+  --color-cat-general: #6B7280;
+  --color-cat-hazard: #D9480F;
+
+  --contour-stroke: rgba(23, 84, 58, 0.085);
+  --mesh-dot: rgba(15, 46, 34, 0.055);
+  --mesh-line: rgba(31, 138, 91, 0.032);
+}
+
+.dark {
+  --theme-bg: #081311;
+  --theme-bg-canvas:
+    radial-gradient(58% 48% at 10% 14%, rgba(76, 195, 138, 0.15) 0%, transparent 72%),
+    radial-gradient(52% 46% at 88% 12%, rgba(46, 125, 215, 0.13) 0%, transparent 70%),
+    radial-gradient(56% 50% at 82% 88%, rgba(197, 242, 119, 0.08) 0%, transparent 70%),
+    radial-gradient(48% 44% at 16% 86%, rgba(122, 79, 214, 0.09) 0%, transparent 72%),
+    linear-gradient(155deg, #071210 0%, #0C1F1C 52%, #091714 100%);
+  --theme-surface: #11221E;
+  --theme-surface-glass: rgba(17, 34, 30, 0.76);
+  --theme-primary: #4CC38A;
+  --theme-primary-hover: #64D19C;
+  --theme-tint: #17382D;
+  --theme-text: #E6F2EC;
+  --theme-text-muted: #9AB4A7;
+  --theme-border: rgba(220, 242, 232, 0.12);
+
+  --contour-stroke: rgba(197, 242, 119, 0.075);
+  --mesh-dot: rgba(230, 242, 236, 0.045);
+  --mesh-line: rgba(76, 195, 138, 0.035);
+}
+
+/* Unique selectable background atmospheres */
+html[data-atmosphere="fjord"] {
+  --theme-bg: #E8F1F4;
+  --theme-bg-canvas:
+    radial-gradient(60% 50% at 12% 10%, rgba(46, 125, 215, 0.18) 0%, transparent 72%),
+    radial-gradient(50% 48% at 88% 20%, rgba(76, 195, 138, 0.16) 0%, transparent 70%),
+    radial-gradient(55% 48% at 72% 88%, rgba(122, 79, 214, 0.11) 0%, transparent 72%),
+    linear-gradient(155deg, #EEF5F7 0%, #E2EDF2 52%, #E8EFF4 100%);
+  --contour-stroke: rgba(28, 76, 118, 0.09);
+}
+
+html.dark[data-atmosphere="fjord"] {
+  --theme-bg: #071019;
+  --theme-bg-canvas:
+    radial-gradient(58% 48% at 10% 14%, rgba(46, 125, 215, 0.22) 0%, transparent 72%),
+    radial-gradient(50% 46% at 88% 18%, rgba(76, 195, 138, 0.12) 0%, transparent 70%),
+    radial-gradient(52% 48% at 75% 88%, rgba(122, 79, 214, 0.15) 0%, transparent 72%),
+    linear-gradient(155deg, #060E17 0%, #0B1B28 52%, #07131D 100%);
+  --contour-stroke: rgba(140, 198, 255, 0.09);
+}
+
+html[data-atmosphere="citrus"] {
+  --theme-bg: #F3EFE4;
+  --theme-bg-canvas:
+    radial-gradient(60% 48% at 10% 12%, rgba(235, 179, 71, 0.22) 0%, transparent 72%),
+    radial-gradient(52% 48% at 90% 16%, rgba(197, 242, 119, 0.24) 0%, transparent 70%),
+    radial-gradient(54% 48% at 78% 88%, rgba(217, 72, 15, 0.10) 0%, transparent 72%),
+    linear-gradient(155deg, #F8F3E8 0%, #EFEADF 52%, #F3EFE2 100%);
+  --contour-stroke: rgba(112, 78, 28, 0.085);
+}
+
+html.dark[data-atmosphere="citrus"] {
+  --theme-bg: #14110B;
+  --theme-bg-canvas:
+    radial-gradient(58% 48% at 12% 14%, rgba(235, 179, 71, 0.16) 0%, transparent 72%),
+    radial-gradient(50% 46% at 88% 18%, rgba(197, 242, 119, 0.11) 0%, transparent 70%),
+    radial-gradient(52% 48% at 78% 88%, rgba(217, 72, 15, 0.13) 0%, transparent 72%),
+    linear-gradient(155deg, #120F0A 0%, #1F190F 52%, #14120C 100%);
+  --contour-stroke: rgba(245, 208, 120, 0.085);
+}
+
+html[data-atmosphere="lavender"] {
+  --theme-bg: #EFEFF6;
+  --theme-bg-canvas:
+    radial-gradient(58% 48% at 10% 12%, rgba(122, 79, 214, 0.14) 0%, transparent 72%),
+    radial-gradient(52% 48% at 88% 18%, rgba(76, 195, 138, 0.15) 0%, transparent 70%),
+    radial-gradient(56% 48% at 72% 88%, rgba(46, 125, 215, 0.12) 0%, transparent 72%),
+    linear-gradient(155deg, #F3F2F9 0%, #E9ECF4 52%, #EEF2F0 100%);
+  --contour-stroke: rgba(74, 52, 138, 0.08);
+}
+
+html.dark[data-atmosphere="lavender"] {
+  --theme-bg: #100E18;
+  --theme-bg-canvas:
+    radial-gradient(58% 48% at 12% 14%, rgba(122, 79, 214, 0.22) 0%, transparent 72%),
+    radial-gradient(52% 46% at 88% 18%, rgba(76, 195, 138, 0.12) 0%, transparent 70%),
+    radial-gradient(52% 48% at 74% 88%, rgba(46, 125, 215, 0.14) 0%, transparent 72%),
+    linear-gradient(155deg, #0D0B14 0%, #171426 52%, #0F1218 100%);
+  --contour-stroke: rgba(196, 178, 255, 0.09);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--theme-bg);
+    color: var(--theme-text);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--theme-bg);
+    background-image: var(--theme-bg-canvas);
+    background-attachment: fixed;
+    color: var(--theme-text);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--theme-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Tactile botanical-linen dot matrix + diagonal micro-grain */
+.bg-noise {
+  background-image:
+    radial-gradient(var(--mesh-dot) 0.7px, transparent 0.7px),
+    repeating-linear-gradient(
+      -35deg,
+      transparent,
+      transparent 28px,
+      var(--mesh-line) 28px,
+      var(--mesh-line) 29px
+    );
+  background-size: 20px 20px, 100% 100%;
+  background-attachment: fixed;
+}
+
+.glass-card {
+  background-color: var(--theme-surface-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--theme-border);
+}
+
+.surface-card {
+  background-color: var(--theme-surface-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--theme-border);
+}
+
+.hero-display {
+  font-size: clamp(2.75rem, 6vw, 5.25rem);
+  line-height: 0.98;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Living slow drift ambient keyframes (compositor-only) */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(12px, -18px, 0) rotate(6deg);
+  }
+}
+
+@keyframes leaf-drift {
+  0% {
+    transform: translate3d(-10px, -12vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.35;
+  }
+  85% {
+    opacity: 0.25;
+  }
+  100% {
+    transform: translate3d(60px, 108vh, 0) rotate(140deg);
+    opacity: 0;
+  }
+}
+
+@keyframes scan-sweep {
+  0% {
+    transform: translateY(0%);
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(280px);
+    opacity: 0.2;
+  }
+}
+
+@keyframes truck-drive {
+  0% {
+    transform: translateX(-18px);
+  }
+  50% {
+    transform: translateX(12px);
+  }
+  100% {
+    transform: translateX(-18px);
+  }
+}
+
+.ambient-drift {
+  animation: float-slow 18s ease-in-out infinite;
+}
+
+.leaf-fall {
+  animation: leaf-drift 22s linear infinite;
+}
+
+.scan-laser {
+  animation: scan-sweep 1.8s ease-in-out infinite;
+}
+
+.truck-move {
+  animation: truck-drive 6s ease-in-out infinite;
+}
+
+.calm-mode .ambient-drift,
+.calm-mode .leaf-fall,
+.calm-mode .truck-move {
+  animation: none !important;
+  opacity: 0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Ensure Leaflet map tiles respect dark mode nicely */
+.dark .leaflet-tile-pane {
+  filter: brightness(0.84) contrast(1.05) saturate(0.82);
+}
+
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 1;
+}
+
+/* Hide scrollbars cleanly where horizontal carousels appear */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,385 @@
+[
+  {
+    "id": "carpenter-offcuts",
+    "title": "Carpenter with wood offcuts & sawdust",
+    "keywords": ["carpenter", "wood", "offcuts", "sawdust", "timber", "plywood", "lumber", "workshop", "shavings"],
+    "summary": "Separate clean untreated solid wood from engineered board or painted/treated timber before reusing, donating, selling, or composting.",
+    "sourceTag": "Human-written",
+    "requiresClarification": {
+      "question": "What kind of wood are your offcuts and sawdust?",
+      "options": [
+        {
+          "id": "raw",
+          "label": "Raw, untreated solid wood",
+          "note": "Safe for composting sawdust, animal bedding, kindling, and food-safe craft projects after proper finishing."
+        },
+        {
+          "id": "treated",
+          "label": "Pressure-treated or chemically preserved wood",
+          "note": "NEVER burn, compost, use for garden beds, or use as animal bedding. Keep dust contained (wear a mask) and dispose via local construction/hazardous rules."
+        },
+        {
+          "id": "painted",
+          "label": "Painted, varnished, MDF, or plywood",
+          "note": "Do not compost sawdust or burn scraps (glues and coatings release harmful fumes). Reuse structurally for non-food projects or dispose via municipal guidelines."
+        }
+      ]
+    },
+    "assumptions": "Assumes dry workshop offcuts of mixed sizes. Always confirm wood treatment before heating, composting, or food-contact reuse.",
+    "safetyWarnings": [
+      "Never compost, burn, or use sawdust from pressure-treated wood, MDF, plywood, or painted timber for animal bedding or edible gardens.",
+      "Wear a dust mask (N95/P2) when bagging fine sawdust and eye protection when cutting small offcuts."
+    ],
+    "actions": {
+      "reuse": [
+        "Turn raw hardwood blocks into modular desk organizers, phone stands, chopping-board strips, or children's building blocks (sanded smooth, rounded corners).",
+        "Use raw untreated sawdust as carbon-rich brown material in compost (mixed thinly with greens) or garden pathway mulch.",
+        "Build workshop jigs, French cleats, or drawer dividers from clean plywood strips."
+      ],
+      "donate": [
+        "Bag clean, nail-free wood offcuts for school woodshops, community maker spaces, art teachers, or scouting clubs.",
+        "Offer raw pine or oak shavings to local community gardens or urban farms (only if confirmed 100% untreated)."
+      ],
+      "sell": [
+        "Bundle matched hardwood offcuts as 'turning blanks' or 'pen/craft packs' in the Maker Shop or local woodworker exchange.",
+        "Finish simple desk trays, coasters, or plant risers from reclaimed walnut/pine strips and price by material + sanding time + finishing cost."
+      ],
+      "compost": [
+        "ONLY untreated solid wood sawdust and shavings go into compost (mix thinly with wet food scraps). Treated, painted, or composite dust must NOT be composted."
+      ],
+      "dispose": [
+        "Place treated, painted, or glued composite dust in sealed bags following local construction/general waste rules. Check your municipal rules before dropping off large loads."
+      ]
+    }
+  },
+  {
+    "id": "tailor-fabric-scraps",
+    "title": "Tailor with fabric scraps & trimmings",
+    "keywords": ["tailor", "fabric", "scraps", "cloth", "textile", "denim", "cotton", "sewing", "threads"],
+    "summary": "Sort cotton, denim, and wool separately from synthetics so scraps become quilts, stuffing, school kits, or craft packs.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes clean dry cutting-room offcuts free of oil, pins, or needles.",
+    "safetyWarnings": [
+      "Double-check all scrap bundles for stray sewing pins, razor blades, or broken needles before donating."
+    ],
+    "actions": {
+      "reuse": [
+        "Patchwork larger denim/cotton scraps into reusable produce bags, tote bags, potholders, or laptop sleeves.",
+        "Shred tiny clean fabric pieces as soft filling for pet beds, draught stoppers, or pincushions."
+      ],
+      "donate": [
+        "Share medium-to-large bright scraps with preschools, art classes, sewing trainees, or quilting guilds.",
+        "Donate spools of usable leftover thread and spare buttons to community repair cafes."
+      ],
+      "sell": [
+        "Sell color-coordinated cotton or denim remnant packs for quilters and embroidery artists.",
+        "List sewn patchwork totes or braided fabric coasters in the Maker Shop."
+      ],
+      "compost": [
+        "Only 100% natural, undyed/natural-dyed cotton, linen, or wool tiny scraps break down slowly in hot compost (remove polyester thread)."
+      ],
+      "dispose": [
+        "Place tiny synthetic offcuts that cannot be stuffed or recycled via local textile drop-offs into general waste only as a last resort."
+      ]
+    }
+  },
+  {
+    "id": "cafe-jars-grounds",
+    "title": "Cafe with glass jars & coffee grounds",
+    "keywords": ["cafe", "coffee", "grounds", "jars", "glass", "beans", "milk", "jugs", "bakery"],
+    "summary": "Redirect nutrient-rich spent coffee grounds to gardens and turn clean glass jars into pantry refill or craft vessels.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes daily food-grade jars without cracked rims and cooled spent espresso/drip grounds.",
+    "safetyWarnings": [
+      "Cool coffee grounds thoroughly before placing in sealed buckets to prevent mold or heat buildup.",
+      "Do not reuse cracked or chipped glass jars for food storage."
+    ],
+    "actions": {
+      "reuse": [
+        "Wash and de-label matching jars for takeaway iced drinks, bulk dry goods, or zero-waste spice refills.",
+        "Mix dry spent coffee grounds lightly into potted-plant soil or use as an odor absorber inside a ventilated dish."
+      ],
+      "donate": [
+        "Offer 'Free Coffee Grounds for Gardens' buckets outside during morning service for home gardeners and community plots.",
+        "Share boxes of clean jars with community kitchens, jam makers, or school science rooms."
+      ],
+      "sell": [
+        "Run a deposit-return jar program for iced coffee or house-made granola.",
+        "Package dried grounds with simple care tags for local mushroom-growing hobbyists (only when freshly cooled and clean)."
+      ],
+      "compost": [
+        "Coffee grounds count as nitrogen-rich 'green' compost material; balance with dry leaves or shredded unbleached cardboard."
+      ],
+      "dispose": [
+        "Broken glass must be wrapped in cardboard/newspaper and labeled safely before following local glass/general rules."
+      ]
+    }
+  },
+  {
+    "id": "farmer-shells-sacks",
+    "title": "Farmer with coconut shells & woven sacks",
+    "keywords": ["farmer", "coconut", "shells", "sacks", "burlap", "jute", "farm", "husks", "garden"],
+    "summary": "Repurpose natural coconut shells and woven grain sacks into nursery planters, mulches, and craft materials.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes clean sun-dried coconut shells and empty feed/grain sacks (note whether sacks are natural jute or woven plastic polypropylene).",
+    "safetyWarnings": [
+      "Do not burn woven plastic (PP) sacks—only compost natural untreated jute/burlap sacks."
+    ],
+    "actions": {
+      "reuse": [
+        "Drill small drainage holes in coconut half-shells to make biodegradable hanging orchid or seedling planters.",
+        "Use natural burlap sacks as breathable root-veg storage bags, weed barriers, or compost-pile covers."
+      ],
+      "donate": [
+        "Offer clean empty grain sacks to neighborhood gardeners for leaf-collection, potato grow bags, or moving heavy tools."
+      ],
+      "sell": [
+        "Sand and food-oil smooth coconut shells into rustic serving bowls, soap dishes, or soy-candle vessels for local craft markets."
+      ],
+      "compost": [
+        "Coconut coir/husks and clean untreated jute sacks break down well when shredded and kept moist; hard shells break down very slowly unless chipped."
+      ],
+      "dispose": [
+        "Worn-out woven plastic sacks that cannot be patched should be checked with agricultural plastic recycling drop-offs before general waste."
+      ]
+    }
+  },
+  {
+    "id": "family-moving-house",
+    "title": "Family moving house",
+    "keywords": ["moving", "house", "relocating", "boxes", "packing", "furniture", "cleaning", "declutter"],
+    "summary": "Plan ahead by passing on usable furniture, flat-packing clean boxes, and separating household chemicals before moving day.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes 1–3 weeks before move-out with a mix of bulky goods, pantry food, and cardboard boxes.",
+    "safetyWarnings": [
+      "Never pack pressurized aerosols, paint tins, propane tanks, or loose batteries inside enclosed moving trucks without safe handling.",
+      "Do not donate expired food, opened medicines, or recalled baby gear."
+    ],
+    "actions": {
+      "reuse": [
+        "Use towels, blankets, and folded sweaters to cushion fragile dishes instead of buying plastic bubble wrap.",
+        "Flatten clean moving boxes promptly to pass along to another mover."
+      ],
+      "donate": [
+        "Donate clean working furniture, kitchenware, books, and bedding via the Donation Hub or local shelter at least 7 days before move-out.",
+        "Share unopened, non-expired pantry staples with a neighborhood food pantry."
+      ],
+      "sell": [
+        "List high-demand small appliances, desks, or shelving early with clear measurements and pickup windows."
+      ],
+      "compost": [
+        "Clear out fridge produce scraps into green organics or a neighbor's compost before turning off the appliance."
+      ],
+      "dispose": [
+        "Drop off leftover paint, cleaners, and dead batteries at your local hazardous waste depot; check local rules for bulk pickup schedules."
+      ]
+    }
+  },
+  {
+    "id": "school-after-event",
+    "title": "School after an event or fair",
+    "keywords": ["school", "event", "fair", "posters", "decorations", "cups", "students", "classroom", "party"],
+    "summary": "Recover reusable signage, art paper, unopened supplies, and clean recyclables with a student sorting station.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes banners, cardboard props, paper cups/plates, leftover stationery, and food scraps.",
+    "safetyWarnings": [
+      "Keep scissors, staples, and wooden skewers out of food and paper recycling bins."
+    ],
+    "actions": {
+      "reuse": [
+        "Store neutral banners, fabric bunting, and laminated signs flat in labeled event bins for next semester.",
+        "Turn single-sided printed posters into scrap drawing sheets for younger classes."
+      ],
+      "donate": [
+        "Pass leftover sealed bottled water or boxed snacks to a local community pantry or sports club.",
+        "Share clean costumes, props, and craft kits with neighboring schools or drama groups."
+      ],
+      "sell": [
+        "Host a post-event student upcycle table turning clean cardboard booths into desk trays or bookmarks."
+      ],
+      "compost": [
+        "Collect fruit peels, vegetable trimmings, and unlined dirty paper napkins in organic bins."
+      ],
+      "dispose": [
+        "Plastic-lined paper cups and foil snack wrappers go in general waste unless your school uses a specialist drop-off scheme."
+      ]
+    }
+  },
+  {
+    "id": "student-old-notebooks",
+    "title": "Student with old notebooks & textbooks",
+    "keywords": ["student", "notebooks", "books", "textbooks", "paper", "exam", "notes", "school", "spiral"],
+    "summary": "Separate blank pages, reusable textbooks, metal spirals, and clean paper before recycling.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes mixed spiral-bound, glued paperback, and hardcover notebooks at end of term.",
+    "safetyWarnings": [
+      "Avoid tossing intact personal IDs or exam admission slips into open public bins—shred personal pages first."
+    ],
+    "actions": {
+      "reuse": [
+        "Remove unused blank sheets from half-filled notebooks and bind them with a binder clip for rough math or sketching pads.",
+        "Cut sturdy cardboard covers into index dividers or bookmarks."
+      ],
+      "donate": [
+        "Donate clean, current-edition textbooks and storybooks to junior students, libraries, or community tutoring centers."
+      ],
+      "sell": [
+        "Pass along clean reference manuals and calculators through a student swap or local bookstore."
+      ],
+      "compost": [
+        "Only shredded plain matte paper (minimal ink, no glossy coating) can act as dry brown compost material."
+      ],
+      "dispose": [
+        "Remove metal spiral coils and plastic covers before placing clean dry paper in recycling. Glossy plastic-laminated covers go in general waste."
+      ]
+    }
+  },
+  {
+    "id": "household-old-clothes",
+    "title": "Household with old clothes & linens",
+    "keywords": ["clothes", "shirt", "t-shirt", "jeans", "linens", "towels", "wardrobe", "textiles", "shoes"],
+    "summary": "Never send wearable clothes to general waste: sort by wearable, repairable, rag-grade, or textile recycling.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes freshly laundered, dry garments and household linens free of mold or chemical stains.",
+    "safetyWarnings": [
+      "Do not donate wet, mildewed, or oil/solvent-soaked garments—they can contaminate an entire charity sorting batch."
+    ],
+    "actions": {
+      "reuse": [
+        "Cut worn 100% cotton T-shirts into soft dusting rags, plant ties, or braided dog toys.",
+        "Repurpose faded towels into pet mats or cleaning cloths."
+      ],
+      "donate": [
+        "Give clean, wearable clothes (no broken zippers or big stains) to verified shelters, thrift shops, or community drives.",
+        "Check animal shelters for gently worn clean blankets and towels."
+      ],
+      "sell": [
+        "Mend buttons and hems, then list quality coats, denim, or vintage pieces in swap events or secondhand marketplaces."
+      ],
+      "compost": [
+        "Only clean 100% natural fibers cut into strips break down slowly in active compost (remove tags, zippers, elastic)."
+      ],
+      "dispose": [
+        "Send clean but unwearable worn-out garments to a textile recycling bin rather than household general waste."
+      ]
+    }
+  },
+  {
+    "id": "home-old-electronics",
+    "title": "Home with old electronics & cables",
+    "keywords": ["electronics", "phone", "laptop", "charger", "cable", "cables", "ewaste", "headphones", "tablet"],
+    "summary": "Protect personal data, keep working devices in circulation, and route dead items and batteries safely to e-waste drop-offs.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes phones, laptops, chargers, USB cables, or small broken appliances.",
+    "safetyWarnings": [
+      "NEVER put lithium batteries, swollen phones, or electronics into household recycling or general waste bins—crushed batteries cause collection-truck fires.",
+      "Always back up data, remove SIM/SD cards, and perform a factory reset before donating or recycling."
+    ],
+    "actions": {
+      "reuse": [
+        "Turn an older working tablet into a dedicated digital cookbook, alarm clock, or e-reader.",
+        "Label spare working USB cables so you stop buying duplicates."
+      ],
+      "donate": [
+        "Donate reset, working phones, laptops, and chargers to verified schools, job-training centers, or digital-inclusion charities."
+      ],
+      "sell": [
+        "Trade in or sell functional devices locally after wiping accounts."
+      ],
+      "compost": [
+        "Never compost any electronic component or battery."
+      ],
+      "dispose": [
+        "Drop off broken electronics, tangled cords, and adapters at an authorized e-waste center. Tape terminals of loose lithium batteries before drop-off."
+      ]
+    }
+  },
+  {
+    "id": "gardener-prunings",
+    "title": "Gardener with prunings & plant waste",
+    "keywords": ["gardener", "garden", "prunings", "branches", "leaves", "grass", "yard", "weeds", "pots"],
+    "summary": "Keep green nutrients on site as mulch, compost, or habitat piles, while isolating diseased plants and invasive seeds.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes untreated residential garden trimmings, leaves, grass clippings, and used plastic nursery pots.",
+    "safetyWarnings": [
+      "Do not home-compost diseased plant matter, thorny clippings near play areas, or aggressive seeding weeds."
+    ],
+    "actions": {
+      "reuse": [
+        "Shred clean woody prunings into free moisture-retaining mulch around shrubs and paths.",
+        "Stack thick straight branches as bean poles or a quiet insect-habitat log pile."
+      ],
+      "donate": [
+        "Stack washed plastic nursery pots and seed trays for local plant clubs or community gardens."
+      ],
+      "sell": [
+        "Pot healthy divided perennials or cuttings into clean reused nursery pots for a neighborhood plant swap or sale."
+      ],
+      "compost": [
+        "Layer dry brown leaves/twigs with green grass clippings for balanced aeration."
+      ],
+      "dispose": [
+        "Place diseased leaves or invasive weeds in municipal green waste if high-heat processed; otherwise bag carefully per local advice."
+      ]
+    }
+  },
+  {
+    "id": "shop-cardboard-boxes",
+    "title": "Shop with shipping cardboard boxes",
+    "keywords": ["shop", "store", "retail", "cardboard", "boxes", "shipping", "delivery", "packaging", "tape"],
+    "summary": "Keep strong shipping cartons in reuse loops, remove excess plastic tape before flattening, and keep stacks dry.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes clean corrugated brown shipping boxes from inventory deliveries.",
+    "safetyWarnings": [
+      "Store flattened cardboard away from exits, heaters, and open flames."
+    ],
+    "actions": {
+      "reuse": [
+        "Reuse sturdy cartons for customer pickups, storage, or outgoing mail orders.",
+        "Shred clean unbleached cardboard as void-fill packing cushioning instead of foam peanuts."
+      ],
+      "donate": [
+        "Offer bundles of intact medium/large boxes to families moving house, food banks, or local charity drives."
+      ],
+      "sell": [
+        "Check if neighboring small e-commerce sellers need clean flat-packed shipping boxes."
+      ],
+      "compost": [
+        "Clean unbleached brown cardboard (all plastic tape and shiny labels removed) makes excellent sheet mulch or compost browns."
+      ],
+      "dispose": [
+        "Flatten and keep dry for cardboard recycling. Remove thick plastic tape and thermal sticker labels where local rules require."
+      ]
+    }
+  },
+  {
+    "id": "office-clearing-out",
+    "title": "Office clearing out stationery & desks",
+    "keywords": ["office", "desk", "stationery", "binders", "chairs", "monitors", "clearing", "corporate", "folders"],
+    "summary": "Audit supplies by working condition first so desks, monitors, and binders serve schools or nonprofits instead of dumpsters.",
+    "sourceTag": "Human-written",
+    "assumptions": "Assumes binders, folders, pens, desks, whiteboards, and IT equipment during a move or renovation.",
+    "safetyWarnings": [
+      "Wipe or securely destroy sensitive business drives before releasing office IT equipment.",
+      "Keep dry toner cartridges and printer batteries out of general bins."
+    ],
+    "actions": {
+      "reuse": [
+        "Reset clean binders, clipboards, and trays inside shared storage for incoming teams.",
+        "Bundle single-sided clean draft sheets into notepad stacks."
+      ],
+      "donate": [
+        "Donate clean office chairs, desks, whiteboards, and boxes of folders/pens to community centers, libraries, or schools."
+      ],
+      "sell": [
+        "List ergonomic chairs, standing desks, and working monitors in local office-reuse marketplaces."
+      ],
+      "compost": [
+        "Only shredded uncoated plain paper (no staples/plastic windows) is suitable for composting."
+      ],
+      "dispose": [
+        "Send dead monitors, keyboards, and cables to certified e-waste recyclers. Return used toner cartridges via manufacturer take-back programs."
+      ]
+    }
+  }
+]

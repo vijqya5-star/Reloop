@@ -1,0 +1,72 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.admin == true;
+    }
+
+    // Users own their profile, passport, pickup schedules, and preferences
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+
+      match /passport/{entryId} {
+        allow read, write: if isOwner(userId);
+      }
+      match /schedules/{scheduleId} {
+        allow read, write: if isOwner(userId);
+      }
+      match /savedIdeas/{ideaId} {
+        allow read, write: if isOwner(userId);
+      }
+    }
+
+    // Donation organizations: public read; verification status controlled ONLY by admin
+    match /organizations/{orgId} {
+      allow read: if true;
+      allow create: if isSignedIn() && request.resource.data.verified == false;
+      allow update, delete: if isAdmin();
+    }
+
+    // Donation needs board: public read; verified orgs/users can create, owner/admin can update
+    match /donationNeeds/{needId} {
+      allow read: if true;
+      allow create: if isSignedIn() && request.resource.data.createdBy == request.auth.uid;
+      allow update, delete: if isSignedIn() && (resource.data.createdBy == request.auth.uid || isAdmin());
+    }
+
+    // Free Marketplace & Wanted Board
+    match /marketplace/{listingId} {
+      allow read: if true;
+      allow create: if isSignedIn() && request.resource.data.ownerId == request.auth.uid;
+      allow update, delete: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
+    }
+
+    // Scan feedback (for improving sorting rules)
+    match /scanFeedback/{feedbackId} {
+      allow create: if true;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // App branding config: public read, admin-only write
+    match /config/brand {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Maker Shop orders: strictly owner or admin, prices calculated server-side
+    match /orders/{orderId} {
+      allow read: if isSignedIn() && (resource.data.buyerId == request.auth.uid || isAdmin());
+      allow create, update, delete: if false;
+    }
+  }
+}
